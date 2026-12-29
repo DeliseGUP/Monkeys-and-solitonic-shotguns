@@ -1,0 +1,25 @@
+Soliton Board Lab -- Dual-Scope Split License Summary
+Copyright (c) 2026 Delise / Soliton Board Lab Contributors
+
+This release uses a clean, legally separated dual-scope license structure
+(zero GNU AGPLv3 Section 7 conflict):
+
+1. CODE, LEAN 4 PROOFS & SCRIPTS -> GNU AGPL-3.0-only (see LICENSE-CODE)
+   SPDX-License-Identifier: AGPL-3.0-only
+   Applies to all released source code, Lean 4 formalizations, Python/C/ASM
+   figure and verification scripts, and executable software artifacts.
+   No additional restrictions beyond standard GNU AGPLv3 apply to code.
+
+2. MANUSCRIPTS, COMPILED PDFs, FIGURES & PROSE -> MITNC-OA-1.0 (see LICENSE-PAPERS)
+   SPDX-License-Identifier: LicenseRef-MITNC-OA-1.0
+   Applies to all research manuscripts, LaTeX prose, compiled PDFs, figures,
+   tables, and documentation. Grants open permission EXCEPT to Excluded Parties
+   (Anthropic, PBC and Affiliates; OpenAI, Inc. / OpenAI OpCo, LLC / OpenAI
+   Global, LLC and Affiliates), and exercises an express machine-readable and
+   contractual text-and-data-mining (TDM) opt-out under Article 4(3) of
+   EU Directive 2019/790.
+
+3. PUBLIC REPOSITORY / PREPRINT DISTRIBUTION
+   Public distribution via Zenodo, GitHub, or arXiv (under arXiv's perpetual,
+   non-exclusive distribution license---never CC0 or CC-BY) preserves both
+   scopes intact.
